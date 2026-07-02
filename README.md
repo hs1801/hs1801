@@ -20,17 +20,15 @@ I build hardware from RTL to silicon, with interests spanning **Digital VLSI, An
 
 ### Digital Design
 `Verilog` `SystemVerilog` 
-`RTL Design`
-`FPGA`
-`AXI4` `FSM` `Pipelining` 
+`RTL Design` `FPGA`
+`Vivado` `FSM` `Pipelining` 
 
 ### Physical Design & DFT
 `Cadence Genus`
 `Cadence Innovus`
 `Cadence Modus`
 `STA`
-`Scan Chain`
-`ATPG`
+`Scan Chain` `ATPG`
 
 ### Analog IC Design
 `Cadence Virtuoso`
@@ -46,15 +44,6 @@ I build hardware from RTL to silicon, with interests spanning **Digital VLSI, An
 `Scikit-Learn`
 `Computer Vision`
 `Deep Learning`
-
-Interested in efficient deployment of ML workloads on specialized hardware.
-
-### Embedded & FPGA
-
-`Vivado`
-`Microcontrollers`
-`Serial Communication`
-`Sensor Interfacing`
 
 ---
 
